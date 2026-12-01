@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TEMPORA - A modern temperature converter.">
+    <title>TEMPORA | Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>TEMPORA<span>.</span></h1>
+            <p>Temperature conversion, simplified.</p>
+        </header>
+
+        <section class="converter-card">
+
+            <h2>Convert Temperature</h2>
+            <p class="subtitle">Enter a value and choose your temperature unit.</p>
+
+            <div class="input-group">
+                <label for="temperature">Temperature Value</label>
+                <input
+                    type="number"
+                    id="temperature"
+                    placeholder="Enter temperature"
+                    step="any"
+                >
+            </div>
+
+            <div class="input-group">
+                <label for="unit">Convert From</label>
+                <select id="unit">
+                    <option value="celsius">Celsius (°C)</option>
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+                    <option value="kelvin">Kelvin (K)</option>
+                </select>
+            </div>
+
+            <button id="convertBtn">Convert Temperature</button>
+
+            <p id="errorMessage" class="error-message"></p>
+
+            <div id="results" class="results">
+                <h3>Conversion Results</h3>
+
+                <div class="result-item">
+                    <span>Celsius</span>
+                    <strong id="celsiusResult">-- °C</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Fahrenheit</span>
+                    <strong id="fahrenheitResult">-- °F</strong>
+                </div>
+
+                <div class="result-item">
+                    <span>Kelvin</span>
+                    <strong id="kelvinResult">-- K</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 TEMPORA. Made with curiosity.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
