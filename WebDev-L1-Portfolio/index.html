@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hayat Kedir - Software Engineering Student Portfolio">
+    <title>Hayat Kedir | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">HK<span>.</span></a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="intro">HELLO, I'M</p>
+            <h1>Hayat <span>Kedir.</span></h1>
+            <h2>Software Engineering Student</h2>
+            <p>
+                I build creative digital experiences and turn
+                ideas into meaningful solutions through code.
+            </p>
+
+            <a href="#projects" class="btn">Explore My Work ↗</a>
+        </div>
+
+        <div class="hero-image">
+    <img src="images/profile.jpg" alt="Hayat Kedir">
+</div>
+    </section>
+
+    <!-- About Section --> 
+   <section id="about" class="about">
+    <h2>About <span>Me</span></h2>
+
+    <div class="about-container">
+        <div class="about-image">
+            <img src="images/about.jpg" alt="Hayat Kedir">
+        </div>
+
+        <div class="about-text">
+            <p>
+                I'm a Software Engineering student at Dire Dawa University
+                with an interest in web development, software design,
+                and creating useful digital solutions. I enjoy learning
+                new technologies and turning creative ideas into projects.
+            </p>
+
+            <p class="about-highlight">
+                Curious mind. Creative thinker. Building ideas one line of code at a time.
+            </p>
+        </div>
+    </div>
+</section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2>My <span>Skills</span></h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">C++</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">Node.js</div>
+            <div class="skill-card">PHP</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">Flutter</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card">Figma</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>Featured <span>Projects</span></h2>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <span class="project-label">01 / WEB DESIGN</span>
+                <h3>NOCTRA</h3>
+                <p>
+                    A futuristic lifestyle concept landing page
+                    showcasing imaginative everyday inventions.
+                </p>
+                <p class="tech">HTML · CSS</p>
+                <a href="https://github.com/HAYAT5-ops/OIBSIP"
+                   target="_blank">View on GitHub ↗</a>
+            </article>
+
+            <article class="project-card">
+                <span class="project-label">02 / SOFTWARE</span>
+                <h3>Smart Parking System</h3>
+                <p>
+                    A parking management project designed to
+                    organize parking slots and manage vehicle entry
+                    and exit.
+                </p>
+                <p class="tech">PHP · MySQL · Java</p>
+                <a href="https://github.com/HAYAT5-ops/smart-parking"
+                   target="_blank">View on GitHub ↗</a>
+            </article>
+
+            <article class="project-card">
+                <span class="project-label">03 / UI & MOBILE</span>
+                <h3>Ride Sharing System</h3>
+                <p>
+                    An intercity ride-sharing application concept
+                    with trip search, booking, and user-friendly
+                    interface designs.
+                </p>
+                <p class="tech">Flutter · Dart · Figma</p>
+                <a href="https://github.com/feyysel/Ride-Sharing-System"
+                   target="_blank">View on GitHub ↗</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Let's <span>Connect</span></h2>
+        <p>Have a project or opportunity in mind? Let's talk.</p>
+
+        <div class="contact-links">
+            <a href="https://github.com/HAYAT5-ops" target="_blank">
+                GitHub ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/hayat-kedir-736243334/"
+               target="_blank">LinkedIn ↗</a>
+
+            <a href="mailto:hayatkedir781@gmail.com">Email Me ↗</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Hayat Kedir. Built with creativity and code.</p>
+    </footer>
+    <button id="backToTop" title="Back to top">↑</button>
+<script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+    const revealElements = document.querySelectorAll(
+    '.about, .skills, .project-card, .contact'
+);
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+revealElements.forEach((element) => {
+    element.classList.add('reveal');
+    revealObserver.observe(element);
+});
+const backToTop = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+        backToTop.style.display = 'block';
+    } else {
+        backToTop.style.display = 'none';
+    }
+});
+
+backToTop.addEventListener('click', () => {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
+</script>
+
+</body>
+</html>
