@@ -13,14 +13,41 @@
 
     <main class="container">
 
-        <header class="header">
-            <h1>TEMPORA<span>.</span></h1>
-            <p>Temperature conversion, simplified.</p>
-        </header>
+        
+
+<header class="header">
+
+    <div class="brand-mark">TEMPORA<span>.</span></div>
+
+    <div class="eyebrow">
+        <span class="status-dot"></span>
+        SMART TEMPERATURE CONVERTER
+    </div>
+
+    <h1>
+        Temperature,<br>
+        <span class="hero-accent">without the guesswork.</span>
+    </h1>
+
+    <p class="hero-description">
+        Switch effortlessly between Celsius, Fahrenheit,
+        and Kelvin. Enter one temperature and discover
+        its equivalent in all three units within seconds.
+    </p>
+
+    <div class="unit-preview">
+        <span><strong>°C</strong> Celsius</span>
+        <span><strong>°F</strong> Fahrenheit</span>
+        <span><strong>K</strong> Kelvin</span>
+    </div>
+
+</header>
+
+
 
         <section class="converter-card">
 
-            <h2>Convert Temperature</h2>
+            <h2><span class="temperature-icon">🌡</span> Convert Temperature</h2>
             <p class="subtitle">Enter a value and choose your temperature unit.</p>
 
             <div class="input-group">
@@ -41,8 +68,10 @@
                     <option value="kelvin">Kelvin (K)</option>
                 </select>
             </div>
-
-            <button id="convertBtn">Convert Temperature</button>
+<div class="button-group">
+    <button id="convertBtn">Convert Temperature</button>
+    <button id="clearBtn" type="button">Clear</button>
+</div>
 
             <p id="errorMessage" class="error-message"></p>
 
